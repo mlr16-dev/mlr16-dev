@@ -3,17 +3,13 @@
 <h2>👨‍💻 Information Technolgy Projects:</h2>
 
 - <b>Active Directory Domain Services Deployment</b>
-  - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
+
 - <b>Raspberry Pi Network Wide Ad Blocking (Pi hole Deployment)</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
+  - [PI-Hole Project Documentation](https://github.com/mlr16-dev/RasberryPi_Network_AD_Blocker) <b><i>
+  </b></i>
 - <b>Automated Threat Response Workflow (LimaCharlie + Tines)</b>
   - [SOAR Documentation](https://github.com/mlr16-dev/Automated_Threat_Response_Lab/tree/main)
 - <b>Cisco Packet Tracer Network Simulation</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Active Directory Domain Services Deployment</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
 
 <h2>📑 Certifications</h2>
  - [CompTia Security+] <br>
