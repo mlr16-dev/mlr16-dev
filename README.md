@@ -3,6 +3,7 @@
 <h2>👨‍💻 Information Technolgy Projects:</h2>
 
 - <b>Active Directory Domain Services Deployment</b>
+     - Documentation Coming Soon
 
 - <b>Raspberry Pi Network Wide Ad Blocking (Pi hole Deployment)</b>
   - [PI-Hole Project Documentation](https://github.com/mlr16-dev/RasberryPi_Network_AD_Blocker) <b><i>
@@ -10,6 +11,11 @@
 - <b>Automated Threat Response Workflow (LimaCharlie + Tines)</b>
   - [SOAR Documentation](https://github.com/mlr16-dev/Automated_Threat_Response_Lab/tree/main)
 - <b>Cisco Packet Tracer Network Simulation</b>
+     - Documentation Coming Soon: CCNA Study Labs
+
+- <b>Defensive Robotics: Securing a Hexapod</b>
+     - Documentation Coming Soon
+
 
 <h2>📑 Certifications</h2>
  - [CompTia Security+] <br>
